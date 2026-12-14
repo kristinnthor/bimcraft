@@ -22,3 +22,8 @@ truck-polymesh = "0.6"
 [profile.release]
 opt-level = 3
 lto = true
+
+# Backport the XML-only feature selection from ricosjp/truck@d662523063d9.
+# Keep the benchmark on its original geometry crates until their next release.
+[patch.crates-io]
+vtkio = { path = "vtkio-xml" }
