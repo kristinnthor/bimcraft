@@ -11,4 +11,6 @@ path = "lib.rs"
 
 [dependencies]
 # Exact upstream commit of vtkio 0.6.3, with no compression codecs.
+# For offline builds, run cargo fetch --locked in the parent project while
+# GitHub is reachable. Preserve the Cargo git and registry caches, then use --offline.
 vtkio_upstream = { package = "vtkio", git = "https://github.com/elrnv/vtkio.git", rev = "d0cfe188683e5b726595a5f6aa0393ec55450b5b", default-features = false, features = ["xml"] }

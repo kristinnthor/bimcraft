@@ -4,6 +4,9 @@
   "type": "module",
   "description": "Test-only packages for bin/test-agents.mjs: the official MCP SDK client and the MCP inspector (never shipped).",
   "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "devDependencies": {
     "@modelcontextprotocol/inspector": "2.13.0",
     "@modelcontextprotocol/sdk": "1.32.2"
